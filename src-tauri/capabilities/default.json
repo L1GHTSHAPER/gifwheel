@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the wheel window",
+  "windows": ["wheel"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-hide"
+  ]
+}

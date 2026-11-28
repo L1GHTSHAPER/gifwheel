@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GifWheel</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <main class="stage" id="stage">
+      <!-- Радиальное колесо Material 3 -->
+      <section class="wheel-view" id="wheelView">
+        <svg class="wheel-svg" id="wheelSvg" viewBox="0 0 460 460" aria-hidden="true"></svg>
+        <div class="wedge-labels" id="wedgeLabels"></div>
+
+        <div class="hub" id="hub">
+          <svg class="hub-ring" viewBox="0 0 124 124" aria-hidden="true">
+            <circle class="hub-track" cx="62" cy="62" r="57" />
+            <circle class="hub-spinner" cx="62" cy="62" r="57" />
+          </svg>
+          <div class="hub-content">
+            <div class="hub-pill" id="hubPill">GIFSKI</div>
+            <div class="hub-title" id="hubTitle">Баланс</div>
+            <div class="hub-sub" id="hubSub">Бросьте видео</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Уведомление о сохранении (Material 3 Card) -->
+      <section class="toast-card hidden" id="toastCard" role="status">
+        <div class="toast-head">
+          <div class="toast-icon" id="toastIcon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <div class="toast-titles">
+            <div class="toast-title" id="toastTitle">GIF сохранён</div>
+            <div class="toast-meta" id="toastMeta">video.gif · 1.4 МБ</div>
+          </div>
+        </div>
+
+        <div class="toast-path" id="toastPath">C:\Users\...</div>
+
+        <div class="toast-actions">
+          <button class="m3-btn m3-btn-tonal" id="btnReveal" type="button">Показать в папке</button>
+          <button class="m3-btn m3-btn-text" id="btnClose" type="button">Закрыть</button>
+        </div>
+
+        <div class="toast-timer">
+          <div class="toast-timer-bar" id="toastTimerBar"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
